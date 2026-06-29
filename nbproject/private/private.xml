@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/view/CourseForm.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/view/DashBoard.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/view/InputNilai.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/view/LoginForm.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/view/StudentForm.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/view/LecturerForm.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/model/Student.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/InputNilaiTest.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/util/DatabaseConnection.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/controller/StudentController.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/controller/CourseController.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/dao/CourseDAO.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/dao/StudentDAO.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/controller/LecturerController.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/controller/KrsController.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/controller/UserController.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/dao/LecturerDAO.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/model/Lecturer.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/model/KRS.java</file>
+            <file>file:/C:/Kuliah/SEMESTER%202/OOP/InputNilaiTest/src/inputnilaitest/dao/KrsDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
