@@ -21,7 +21,7 @@ import inputnilaitest.model.Lecturer;
 public class KrsController {
     private InputNilai view;
     private KrsDAO dao;
-
+    
     public KrsController(InputNilai view) {
         this.view = view;
         this.dao = new KrsDAO();
@@ -91,12 +91,12 @@ public class KrsController {
     
     // Variabel untuk melacak halaman
     private int currentPage = 1;
-    private int limit = 10; // Jumlah baris per halaman
+    private int limit = 15; // Jumlah baris per halaman
 
     // 1. Method untuk memuat data dengan pagination
     public void loadTableData(javax.swing.JTable table, javax.swing.JLabel labelPage) {
         int offset = (currentPage - 1) * limit;
-        int totalRows = dao.getTotalRowsKrs(""); // Pastikan method ini ada di KrsDAO
+        int totalRows = dao.getTotalRowsKrs(""); 
         int totalPages = (int) Math.ceil((double) totalRows / limit);
         
         // Update label halaman di view

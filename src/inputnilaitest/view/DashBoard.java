@@ -176,11 +176,14 @@ public class DashBoard extends javax.swing.JFrame {
         
         // Jika user memilih 'Yes' (Ya)
         if (confirm == javax.swing.JOptionPane.YES_OPTION) {
-            // 1. Buka kembali halaman Login
+            
+            // 1. Cari dan tutup SEMUA jendela (form) yang sedang terbuka
+            for (java.awt.Window window : java.awt.Window.getWindows()) {
+                window.dispose();
+            }
+            
+            // 2. Buka kembali halaman Login yang bersih
             new LoginForm().setVisible(true);
-
-            // 2. Tutup jendela Dashboard ini
-            this.dispose();
         }
     }//GEN-LAST:event_BtnLogoutActionPerformed
 

@@ -21,7 +21,7 @@ public class Student extends Person {
         krsList = new ArrayList<>();
     }
 
-    // Logic Validasi: NIM harus berisi angka dan panjangnya 10 karakter
+    
     public static boolean isNimValid(String nim) {
         return nim != null && nim.matches("\\d+");
     }

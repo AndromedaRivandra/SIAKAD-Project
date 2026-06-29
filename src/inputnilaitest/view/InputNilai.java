@@ -355,7 +355,10 @@ public class InputNilai extends javax.swing.JFrame {
                         .addGap(32, 32, 32)
                         .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(70, 70, 70)
+                        .addGap(283, 283, 283)
+                        .addComponent(jLabel1))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(73, 73, 73)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                             .addGroup(layout.createSequentialGroup()
                                 .addGap(6, 6, 6)
@@ -364,10 +367,7 @@ public class InputNilai extends javax.swing.JFrame {
                                 .addComponent(jLabel14)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                                 .addComponent(jButtonNext))
-                            .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 676, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(283, 283, 283)
-                        .addComponent(jLabel1)))
+                            .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 676, javax.swing.GroupLayout.PREFERRED_SIZE))))
                 .addContainerGap(58, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
@@ -379,14 +379,14 @@ public class InputNilai extends javax.swing.JFrame {
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                     .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 49, Short.MAX_VALUE)
+                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 281, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(18, 18, 18)
-                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 293, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jButtonPrevious)
                     .addComponent(jButtonNext)
                     .addComponent(jLabel14))
-                .addContainerGap(74, Short.MAX_VALUE))
+                .addGap(43, 43, 43))
         );
 
         pack();
@@ -445,7 +445,7 @@ public class InputNilai extends javax.swing.JFrame {
                 int uts = Integer.parseInt(jTextField2.getText());
                 int uas = Integer.parseInt(jTextField3.getText());
                 
-                // Lempar angka MENTAH ke Controller, biarkan Controller yang berpikir!
+                // Lempar angka MENTAH ke Controller
                 controller.insertKRS(
                     selecttedStudent.getNim(),
                     selecttedStudent.getName(),
@@ -558,7 +558,7 @@ public class InputNilai extends javax.swing.JFrame {
                 }
             }
             
-            // Sinkronkan ComboBox Matakuliah (PERBAIKAN UTAMA)
+            // Sinkronkan ComboBox Matakuliah 
             for (int i = 0; i < comboModelCourse.getSize(); i++) {
                 // Gunakan getCourseName() karena yang diambil dari tabel adalah Nama MK
                 if (comboModelCourse.getElementAt(i).getCourseName().equals(namaMkTabel)) {

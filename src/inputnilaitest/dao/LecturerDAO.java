@@ -17,7 +17,7 @@ import java.util.List;
 public class LecturerDAO {
     
     public boolean insert(Lecturer lecturer) {
-        // Hapus kolom expertise dan satu tanda tanya (?) di VALUES
+        
         String sql = "INSERT INTO lecturer (nidn, name) VALUES (?, ?)";
         try (Connection conn = DatabaseConnection.getConnection();
              PreparedStatement ps = conn.prepareStatement(sql)) {
@@ -30,7 +30,7 @@ public class LecturerDAO {
     }
     
     public boolean update(Lecturer lecturer) {
-        // Hapus update expertise dari query
+        
         String sql = "UPDATE lecturer SET name = ? WHERE nidn = ?";
         try (Connection conn = DatabaseConnection.getConnection();
              PreparedStatement ps = conn.prepareStatement(sql)) {
@@ -62,7 +62,7 @@ public class LecturerDAO {
             ps.setString(2, "%" + keyword + "%");
             ResultSet rs = ps.executeQuery();
             while (rs.next()) {
-                // Di model Lecturer baru, konstruktornya butuh (idCard, name, nidn) saja
+                
                 list.add(new Lecturer(
                     rs.getString("nidn"), 
                     rs.getString("name"), 

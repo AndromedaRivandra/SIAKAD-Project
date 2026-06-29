@@ -6,7 +6,7 @@ public class KRS {
     private String grade;
     private Lecturer lecturer;
     
-    // 1. Variabel student ditambahkan di sini
+    
     private Student student; 
             
     public KRS(Course course, Lecturer lecturer, double score) {
@@ -32,12 +32,12 @@ public class KRS {
         return grade;
     }
     
-    // 2. Getter untuk Student yang benar
+    
     public Student getStudent() {
         return student;
     }
 
-    // 3. Setter untuk Student yang sudah dibersihkan dari error
+    
     public void setStudent(Student student) {
         this.student = student;
     }
